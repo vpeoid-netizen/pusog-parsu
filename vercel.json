@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "functions": {
+    "api/news.js": { "maxDuration": 60 },
+    "api/image.js": { "maxDuration": 30 }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}
