@@ -176,6 +176,16 @@ h1, h2 {
 .switch button.is-on, .year-tabs button.is-on, .place-row button.is-on, .stepper button.is-on {
   background: var(--ivory); color: var(--navy); border-color: var(--ivory);
 }
+.section .switch button {
+  color: var(--navy);
+  background: var(--white);
+  border-color: rgba(18, 42, 84, 0.28);
+}
+.section .switch button.is-on {
+  background: var(--navy);
+  color: var(--ivory);
+  border-color: var(--navy);
+}
 .switch button.is-on span, .stepper button.is-on span { color: var(--blue); }
 .stage { min-height: 280px; }
 .imperative { font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.6rem); margin: 0 0 1rem; line-height: 1.1; }
